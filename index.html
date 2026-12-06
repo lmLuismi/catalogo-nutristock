@@ -4,7 +4,7 @@
 <style>
 :root{--g:#2e7d32}
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f6faf3;color:#222}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#111;color:#eee}
 header{background:var(--g);color:#fff;text-align:center;padding:14px 10px}
 header h1{font-size:20px;margin:6px 0 2px}
 header p{font-size:12px;margin:0;opacity:.92;line-height:1.5}
@@ -16,51 +16,51 @@ summary.cat{background:var(--g);color:#fff;border-radius:10px;padding:10px 14px;
 summary.cat::-webkit-details-marker{display:none}
 summary.cat .c{font-size:11px;font-weight:normal;opacity:.85}
 details.catbox[open] summary.cat{border-radius:10px 10px 0 0;margin-bottom:4px}
-.card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:10px 12px;margin:8px 0}
+.card{background:#1e1e1e;border:1px solid #333;border-radius:12px;padding:10px 12px;margin:8px 0}
 /* Una LÍNEA HORIZONTAL por presentación: [info a la izq] [foto al medio] [controles + y - a la der] */
 .linea{display:flex;align-items:center;gap:10px;padding:6px 0}
-.linea+.linea{border-top:1px solid #d8c49e}
+.linea+.linea{border-top:1px solid #333}
 .linea .info{flex:1;min-width:0}
-.linea .info h2{font-size:14px;margin:0 0 2px;line-height:1.2}
-.linea .info small{color:#888;font-size:11px}
-.linea .foto{width:72px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0;border:2px solid #e8f5e9}
+.linea .info h2{font-size:14px;margin:0 0 2px;line-height:1.2;color:#fff}
+.linea .info small{color:#aaa;font-size:11px}
+.linea .foto{width:72px;height:72px;object-fit:cover;border-radius:10px;flex-shrink:0;border:2px solid #333}
 .stepper{display:flex;align-items:center;gap:8px}
 .stepper button{width:44px;height:44px;border:none;border-radius:50%;background:var(--g);color:#fff;font-size:24px;line-height:1}
 .stepper button:disabled{background:#ccc}
 .stepper .n{min-width:30px;text-align:center;font-weight:bold;font-size:18px}
 .mayor{font-size:11px;color:#1b5e20;margin-top:6px}
 .sins{font-size:11px;color:#888;margin-top:6px;font-style:italic}
-.bar{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid var(--g);padding:10px;display:flex;gap:8px;align-items:center}
+.bar{position:fixed;bottom:0;left:0;right:0;background:#151515;border-top:2px solid var(--g);padding:10px;display:flex;gap:8px;align-items:center}
 .bar .tot{font-size:16px;font-weight:bold}
 .bar button{flex:1;padding:10px;border:none;border-radius:8px;font-weight:bold;color:#fff}
 .bar .cop{background:#455a64}.bar .wsp{background:#25D366}
 .bar button:disabled{background:#bbb}
 /* Buscador + chips de categoría + ordenar: barra pegada arriba (queda visible al scrollear) */
-.topbar{position:sticky;top:0;z-index:20;background:#fff;padding:8px 10px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
-.topbar input{width:100%;padding:10px 12px;border:2px solid var(--g);border-radius:10px;font-size:15px;box-sizing:border-box}
+.topbar{position:sticky;top:0;z-index:20;background:#151515;padding:8px 10px;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.topbar input{width:100%;padding:10px 12px;border:2px solid var(--g);border-radius:10px;font-size:15px;box-sizing:border-box;background:#1e1e1e;color:#eee}
 .chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px}
 .chips::-webkit-scrollbar{height:0}
-.chip{flex:0 0 auto;white-space:nowrap;padding:6px 12px;border-radius:20px;border:1px solid var(--g);background:#fff;color:var(--g);font-size:12px;font-weight:bold;cursor:pointer}
+.chip{flex:0 0 auto;white-space:nowrap;padding:6px 12px;border-radius:20px;border:1px solid var(--g);background:#1e1e1e;color:#81c784;font-size:12px;font-weight:bold;cursor:pointer}
 .chip .cnt{font-weight:normal;opacity:.7}
 .chip.activo{background:var(--g);color:#fff}
-.orden{font-size:12px;color:#666;padding:6px 0}
+.orden{font-size:12px;color:#aaa;padding:6px 0}
 .orden button{padding:4px 10px;border-radius:16px;border:1px solid #ccc;background:#fff;font-size:12px;cursor:pointer;margin-left:4px}
 .orden button.activo{background:var(--g);color:#fff;border-color:var(--g)}
 /* Click reveal de foto: */
 .foto-trigger{display:inline-block;margin:6px 4px 0 0;padding:5px 12px;border-radius:20px;background:var(--g);color:#fff;font-size:12px;font-weight:bold;cursor:pointer;border:none}
 .foto-trigger:active{opacity:.8}
 .foto-reveal{position:relative;padding:8px 0 4px}
-.foto-reveal-inner{position:relative;display:inline-block;background:#fff;border-radius:12px;padding:14px;box-shadow:0 4px 18px rgba(0,0,0,.18);text-align:center}
-.foto-nombre{font-size:15px;font-weight:bold;margin:0 0 8px;color:#1b5e20}
-.foto-grande{max-height:280px;border-radius:8px;border:1px solid #ddd;object-fit:contain}
+.foto-reveal-inner{position:relative;display:inline-block;background:#1e1e1e;border-radius:12px;padding:14px;box-shadow:0 4px 18px rgba(0,0,0,.18);text-align:center}
+.foto-nombre{font-size:15px;font-weight:bold;margin:0 0 8px;color:#81c784}
+.foto-grande{max-height:280px;border-radius:8px;border:1px solid #333;object-fit:contain}
 .foto-close{position:absolute;top:6px;right:8px;background:#c62828;color:#fff;border:none;border-radius:50%;width:26px;height:26px;font-size:13px;font-weight:bold;cursor:pointer;line-height:1;text-align:center}
-#sinres{text-align:center;color:#888;padding:24px;font-size:13px}
+#sinres{text-align:center;color:#aaa;padding:24px;font-size:13px}
 body{padding-bottom:80px}
 /* Carrito flotante: boton + previsualizacion del pedido armado */
 #cbtn{position:fixed;right:12px;bottom:88px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--g);color:#fff;font-size:24px;border:3px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.35);cursor:pointer}
 #cbtn .cbn{position:absolute;top:-6px;right:-6px;background:#c62828;color:#fff;font-size:11px;font-weight:bold;border-radius:50%;width:22px;height:22px;line-height:22px;text-align:center;display:none}
 #cprev{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:50}
-.cbox{background:#fff;margin:56px auto 0;max-width:520px;max-height:78vh;overflow:auto;border-radius:14px;padding:14px}
+.cbox{background:#1e1e1e;margin:56px auto 0;max-width:520px;max-height:78vh;overflow:auto;border-radius:14px;padding:14px}
 .chead{display:flex;justify-content:space-between;align-items:center;font-weight:bold;font-size:17px;border-bottom:2px solid var(--g);padding-bottom:6px;margin-bottom:4px}
 .chead button{border:none;background:#c62828;color:#fff;border-radius:8px;padding:4px 10px;font-size:12px;font-weight:bold;cursor:pointer}
 .cit{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #eee;font-size:14px}
