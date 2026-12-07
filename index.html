@@ -42,13 +42,13 @@ main.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:6px 16px 1
 main.grid .card{background:var(--blanco);border:none;border-radius:16px;padding:12px;margin:0;box-shadow:0 1px 4px var(--sombra);overflow:hidden}
 main.grid .card-img{width:100%;height:160px;object-fit:cover;border-radius:10px 10px 0 0;margin:-12px -12px 10px;display:block}
 main.grid .card-body{display:flex;flex-direction:column;gap:6px}
-main.grid .card-title{font-size:13px;font-weight:700;color:var(--marron-osc);line-height:1.2;margin:0}
+main.grid .card-title{text-align:center;font-size:13px;font-weight:700;color:var(--marron-osc);line-height:1.2;margin:0}
 main.grid .card-price{font-size:14px;font-weight:700;color:var(--marron-osc)}
 main.grid .card-price .card-unit{font-size:10.5px;font-weight:400;color:var(--gris)}
 main.grid .card-sub{font-size:11.5px;color:var(--marron);font-weight:500}
 main.grid .card-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0}
 main.grid .card-row+.card-row{border-top:1px solid #f0e9dd}
-main.grid .card-info{min-width:0}
+main.grid .card-info{min-width:0; align-items:center}
 main.grid .stepper{display:flex;align-items:center;gap:8px}
 main.grid .stepper button{width:36px;height:36px;border:none;border-radius:50%;background:var(--verde);color:#fff;font-size:18px;line-height:1;font-weight:bold;box-shadow:0 1px 3px rgba(111,139,97,.3);cursor:pointer;transition:transform .1s;flex-shrink:0}
 main.grid .stepper button:active{transform:scale(.92)}
