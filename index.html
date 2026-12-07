@@ -184,6 +184,87 @@ main.grid .live-saving{font-size:11px;font-weight:700;color:#465333;text-align:c
 
 /* Carrito premium compacto V3 */
 #cprev .cbox{max-width:540px;background:#fcfaf5}.chead{gap:10px}.cart-heading{flex:1;min-width:0}.cart-heading small{display:block;font-size:13px;font-weight:400;color:#596450;margin-top:3px}.cart-product{background:#fffdf8;border:1px solid #dedfd3;border-radius:12px;padding:12px;margin:10px 0}.cart-product-head{display:flex;align-items:center;gap:10px;padding-bottom:10px}.cart-thumb{width:54px;height:54px;flex:0 0 54px;border-radius:8px;background:#f0eee6;object-fit:contain}.cart-thumb-empty{display:grid;place-items:center;color:#596450}.cart-product-name{flex:1;min-width:0}.cart-product-name h3{margin:0 0 3px;font-size:16px}.cart-product-name small{font-size:13px;color:#596450}.cart-remove{min-width:44px;min-height:44px;display:grid;place-items:center;border:0;background:transparent;color:#596450;cursor:pointer;border-radius:8px}.cart-line{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;border-top:1px solid #e1e0d6;padding:10px 0}.cart-line:last-child{padding-bottom:0}.cart-line-label strong,.cart-line-label small{display:block}.cart-line-label small{font-size:12px;color:#596450}.cart-line-actions{display:flex;flex-wrap:nowrap;gap:4px;background:#eef0e6;border-radius:9px}.cart-line-actions button{border:0;background:transparent;min-width:44px;min-height:44px}.cart-line-actions strong{min-width:18px;text-align:center}.line-amount{font-size:15px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}.cart-summary{background:#edefdf;padding:14px}.cart-summary .ctot{align-items:center;padding-bottom:0}.cart-summary .ctot small{display:block;font-size:12px;font-weight:400;color:#596450}.cart-summary .ctot strong{white-space:nowrap;font-size:22px}.cact{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cact .wsp{grid-column:1/-1}.cact .cop,.cact .continue-shop{margin:0;background:#fffdf8;color:#293321;border:1px solid #d5dac9;font-size:14px;width:100%}.cart-help{text-align:center;font-size:12px;margin:10px 0 0}.cart-help svg,.cact svg{width:18px;height:18px;flex-shrink:0;vertical-align:middle}.cart-remove:focus-visible{outline:3px solid #293321;outline-offset:2px}@media(max-width:360px){.cart-line{grid-template-columns:minmax(0,1fr) auto}.line-amount{grid-column:2;grid-row:2}.cart-line-actions{grid-column:2;grid-row:1}.cart-summary .ctot strong{font-size:19px}}
+
+/* ===== NUTRISTOCK GREEN CHRISTMAS — SOLO COLORES ===== */
+:root{
+  --nc-pine:#192B23;
+  --nc-mint:#7B925E;
+  --nc-soft:#A6B890;
+  --nc-light:#C6D3B5;
+  --nc-pale:#E1E8D6;
+  --nc-red:#7F1A1C;
+  --nc-snow:#FCF1DB;
+  --nc-chocolate:#563A25;
+  --nc-ink:#101E16;
+  --nc-muted:#35472C;
+  --nc-border:#879D70;
+  --crema:var(--nc-pine);
+  --marron-osc:var(--nc-pine);
+  --marron:var(--nc-pine);
+  --verde:var(--nc-pine);
+  --beige:var(--nc-border);
+  --beige-light:var(--nc-light);
+  --gris:var(--nc-muted);
+  --blanco:var(--nc-pale);
+  --sombra:rgba(0,0,0,.12);
+}
+body,header,.search-zone,.topnav{background:var(--nc-pine);color:var(--nc-snow)}
+.brand,.cart-icon,.fiscal-sub,.products-header h2,.cat-title,#sinres{color:var(--nc-snow)}
+.cat-title,.search-zone,.topnav{border-color:var(--nc-mint)}
+.cart-icon .cbn{background:var(--nc-red);color:var(--nc-snow)}
+.hero{background:linear-gradient(110deg,var(--nc-mint),var(--nc-light));border-color:var(--nc-border)}
+.hero h1,.hero-tag,.hero-sub{color:var(--nc-ink)}
+.hero-img{background:var(--nc-soft);color:var(--nc-pine)}
+.hero-cta{background:var(--nc-red);color:var(--nc-snow)}
+.trust-shop{color:var(--nc-pine)}
+.trust-inner,.repeat-shop{background:var(--nc-light);border-color:var(--nc-border)}
+.trust-note,.repeat-shop p{color:var(--nc-muted)}
+.repeat-shop button{background:var(--nc-pine);color:var(--nc-snow);border-color:var(--nc-pine)}
+#buscar{background:var(--nc-light);color:var(--nc-pine);border-color:var(--nc-border)}
+#buscar::placeholder{color:var(--nc-muted)}
+#buscar:focus{border-color:var(--nc-snow)}
+.chip,.orden button{background:var(--nc-mint);color:var(--nc-ink);border-color:var(--nc-soft)}
+.chip.activo,.orden button.activo{background:var(--nc-light);color:var(--nc-pine);border-color:var(--nc-light)}
+.chip .cnt{color:var(--nc-ink)}
+main.grid .card{background:var(--nc-mint);border-color:var(--nc-soft);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+main.grid .photo{background:var(--nc-soft)}
+.photo.empty{color:var(--nc-pine)}
+main.grid .card-title,main.grid .card-sub,main.grid .mayor,main.grid .sins{color:var(--nc-ink)}
+main.grid .fav{background:var(--nc-pale);color:var(--nc-pine);border-color:var(--nc-border)}
+main.grid .fav[aria-pressed=true]{background:var(--nc-red);color:var(--nc-snow)}
+main.grid .card-row{background:var(--nc-light);border-color:var(--nc-border)}
+main.grid .card-row+.card-row,main.grid .mayor{border-color:var(--nc-pine)}
+main.grid .pres-label,main.grid .pres-price{color:var(--nc-pine)}
+main.grid .stepper{background:var(--nc-pale);border-color:var(--nc-border)}
+main.grid .stepper button{background:var(--nc-pine);color:var(--nc-snow)}
+main.grid .stepper button[data-dec]{background:var(--nc-soft);color:var(--nc-pine)}
+main.grid .stepper button:disabled{background:var(--nc-pale);color:var(--nc-muted)}
+main.grid .live-regular{color:var(--nc-chocolate)}
+main.grid .live-tag{background:var(--nc-red);color:var(--nc-snow)}
+main.grid .live-saving{color:var(--nc-pine)}
+.nav-btn{color:var(--nc-snow)}
+.nav-btn.active{background:var(--nc-mint);color:var(--nc-ink)}
+.bar{background:var(--nc-light);border-color:var(--nc-border)}
+.bar-label{color:var(--nc-muted)}
+.bar-total{color:var(--nc-pine)}
+.cart-btn{background:var(--nc-red);color:var(--nc-snow)}
+.whatsapp-btn{background:var(--nc-pine);color:var(--nc-snow)}
+.bar-btn:disabled,.cact button:disabled{background:var(--nc-soft);color:var(--nc-muted)}
+#cprev{background:rgba(0,0,0,.55)}
+#cprev .cbox,.cact{background:var(--nc-light);color:var(--nc-pine)}
+.chead,.ctot{color:var(--nc-pine);border-color:var(--nc-border)}
+.chead button{background:var(--nc-pine);color:var(--nc-snow)}
+.cart-product{background:var(--nc-pale);border-color:var(--nc-border)}
+.cart-thumb,.cart-line-actions{background:var(--nc-soft)}
+.cart-heading small,.cart-thumb-empty,.cart-product-name small,.cart-line-label small,.cart-summary .ctot small,.cart-help{color:var(--nc-muted)}
+.cart-product h3,.cart-line-label,.cart-remove,.cart-line-actions button{color:var(--nc-pine)}
+.cart-line{border-color:var(--nc-border)}
+.cart-summary{background:var(--nc-soft)}
+.cact .wsp{background:var(--nc-pine);color:var(--nc-snow)}
+.cact .cop,.cact .continue-shop{background:var(--nc-pale);color:var(--nc-pine);border-color:var(--nc-border)}
+#cart-notice:not([hidden]){background:var(--nc-pine);color:var(--nc-snow)}
+button:focus-visible,a:focus-visible{outline-color:var(--nc-soft)}
+.cart-line-actions button:focus-visible,.repeat-shop button:focus-visible,.cbox button:focus-visible,.cart-remove:focus-visible{outline-color:var(--nc-pine)}
 </style>
 </head>
 <body>
