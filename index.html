@@ -122,6 +122,25 @@ main.grid .mayor b{font-size:13px;}
 @media(max-width:340px){main.grid .card-body{padding:7px;}main.grid .card-row{padding:6px 4px;}}
 @media print{main.grid .stepper{display:none!important;}}
 
+/* Centrar peso y precio */
+main.grid .card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    gap: 4px;
+}
+
+main.grid .pres-label,
+main.grid .pres-price {
+    width: 100%;
+    text-align: center;
+}
+
+}
+
 </style></head>
 <body>
 <header>
@@ -136,7 +155,7 @@ main.grid .mayor b{font-size:13px;}
     </button>
   </div>
 </header>
-<div class="fiscal-sub">RUC: 10709942463</div>
+<div class="fiscal-sub"></div>
 <section class="hero">
   <div class="hero-content">
     <span class="hero-tag">PRODUCTOS NATURALES</span>
